@@ -1,0 +1,78 @@
+name: Bug report
+description: Something in BIM Draw does not work as it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting! **Everything here is public:** do not attach project files or pictures of a client's design.
+        When you open this form from BIM Draw (*Help → Report a bug*), the version and browser fields are already filled in.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong – an error message, a wrong drawing, a frozen window…
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, step by step (from a new project or the sample project, if you can).
+      placeholder: |
+        1. Draw a curved wall
+        2. Add a window to it
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: false
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots or a screen recording
+      description: Drag pictures or a short video here. Please do not show private designs.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: BIM Draw version
+      description: Help → Version (filled in when reported from the program).
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: Project file format
+      placeholder: "2"
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: "Chrome 143 on Windows 11"
+    validations:
+      required: false
+  - type: textarea
+    id: errors
+    attributes:
+      label: Error messages
+      description: Error messages the program showed, if any (filled in when reported from the program).
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Privacy
+      options:
+        - label: I understand that this report is public and I have not attached private project files or designs.
+          required: true

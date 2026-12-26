@@ -1,0 +1,30 @@
+name: Improvement suggestion
+description: An idea that would make BIM Draw better.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea! **Everything here is public:** do not attach project files or pictures of a client's design.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The task or the situation where the program falls short today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work?
+      description: Your idea – a sketch or a screenshot of another program helps too.
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: BIM Draw version
+      placeholder: "0.1.1"
+    validations:
+      required: false
